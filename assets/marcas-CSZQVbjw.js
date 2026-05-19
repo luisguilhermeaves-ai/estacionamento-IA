@@ -1,0 +1,1 @@
+import"./main-CFwpDfL0.js";import{i as r}from"./crud-8-x0fOaF.js";import"./alerts-CBYR6n42.js";import"./layout-Dcl5rIF1.js";import"./pagination-BBkxAKYX.js";r({titulo:"Marcas",formTitulo:"Cadastro de marca",tabela:"marcas",select:"id, nome",ordenarPor:"nome",campos:[{nome:"nome",label:"Nome",obrigatorio:!0}],colunas:[{label:"Nome",valor:o=>o.nome}]});
